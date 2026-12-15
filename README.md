@@ -1,22 +1,18 @@
-# Plugin Template for Imago
+# Mandelbrot Plugin Imago
 
-Simple plugin template for the Imago project.
+Simple plugin demonstrating computation of Mandelbrot fractal using Imago library and CS4J array package.
 
 ## Installation
 
-* create a new project from this template
-* clone it locally
+* Download the latest jar file, or clone and compile the project
+* put mandelbrot.jar file into plugin directory of current Imago installation
+* restart Imago
+* Run the plugin by clicking the "Plugins -> Demos -> Fractal -> Mandelbrot" menu
+  
+## Usage
 
-## Configuration
+The plugin can zoom in generated images
 
-* update the `pom.xml` file with information relevant to the plugin to create (in particular the "artifactId" tag)
-* add the necessary dependencies if needed
-
-Note: CS4J and Imago are not available as dependencies yet. Within eclipse, they can be added from the contextual menu "properties > Java Build Path", and selecting the "Libraries" tab.
-
-## Edition
-
-* start from the file `my.plugin.HelloImagoPlugin` to develop own plugin and asociated files
-* update the `plugins.config` configuration file
-
-Package into a jar file, and put into the `plugins` directory of the current imago installation (can be the development version if necessary).
+1. Generate Base Image: Run Plugins -> Mandelbrot Set (ROI Zoom) to render the full Mandelbrot set.
+2. Draw a Selection: Select Imago's Rectangle (or Polygon/Ellipse) selection tool in the toolbar and drag a box over a feature of interest (such as Seahorse Valley).
+3. Zoom In: With that image window focused, run Mandelbrot Set (ROI Zoom) again. The dialog automatically populates with the complex coordinates of your ROI and scales Max Iterations to preserve detail.
