@@ -2,6 +2,8 @@
 
 Simple plugin demonstrating computation of Mandelbrot fractal using Imago library and CS4J array package.
 
+![Computing Mandelbrot fractal with Imago](doc/images/mandelbrot.png)
+
 ## Installation
 
 * Download the latest jar file, or clone and compile the project
