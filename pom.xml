@@ -9,14 +9,14 @@
     <groupId>net.scicompj</groupId>
     <!-- artifactId is the name of the generated plugin. -->
     <!--  Maven recomendation is to use lower-case -->
-    <artifactId>plugin-template</artifactId>
+    <artifactId>mandelbrot</artifactId>
     <!-- The version should be updated for each release. The '-SNAPSHOT' suffix
     indicates a non-stable version. -->
     <version>0.0.1-SNAPSHOT</version>
 
     <!-- Name and description of the plugin: use what you want -->
-    <name>Plugin Template</name>
-    <description>Simple plugin template</description>
+    <name>Mandelbrot</name>
+    <description>Computes the Mandelbrot set</description>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
